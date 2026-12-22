@@ -3,7 +3,7 @@ kind: Service
 metadata:
   name: weather-app-service
 spec:
-  type: NodePort
+  type: NodePort # expose the service on each Node's IP to test the application
   selector:
     app: weather-app
     namespace: weather-data-collector

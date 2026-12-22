@@ -47,13 +47,13 @@ spec:
             - name: MONGO_INITDB_ROOT_USERNAME
               valueFrom:
                 secretKeyRef:
-                  name: mongo-secret
+                  name: mongo-secrets
                   key: MONGO_USERNAME
                   optional: false
 
             - name: MONGO_INITDB_ROOT_PASSWORD
               valueFrom:
                 secretKeyRef:
-                  name: mongo-secret
+                  name: mongo-secrets
                   key: MONGO_PASSWORD
                   optional: false
